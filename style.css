@@ -60,9 +60,23 @@ nav ul li a:hover {
     min-height: 90vh;
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 40px;
     padding: 50px 10%;
     background: linear-gradient(135deg, #203b32, #426b4e);
     color: white;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    width: min(35vw, 350px);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 5px solid #b9f36b;
+    border-radius: 50%;
 }
 
 .hero-content h3 {
@@ -190,6 +204,16 @@ footer {
 
     .hero-content h1 {
         font-size: 36px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: min(60vw, 250px);
     }
 
     .skills-container,
